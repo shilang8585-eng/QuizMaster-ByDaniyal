@@ -1,1 +1,1 @@
-# Quiz-Master
+# QuizMaster-ByDaniyal
